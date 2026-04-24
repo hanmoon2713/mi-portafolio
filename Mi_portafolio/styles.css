@@ -1,0 +1,343 @@
+
+/* ===================== */
+/* GENERAL */
+/* ===================== */
+
+body {
+  margin: 0;
+  font-family: 'Londrina Solid', cursive;
+  background: #F3CCDE;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 393px;
+  background: #d9d9d9;
+}
+
+/* ===================== */
+/* HEADER */
+/* ===================== */
+
+.header {
+  width: 393px;
+  height: 135px;
+  background: linear-gradient(90deg, #AE5CDE 22%, #645DA1 88%);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 28px;
+}
+
+/* ===================== */
+/* INICIO */
+/* ===================== */
+
+.inicio {
+  padding: 20px;
+}
+
+.inicio h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  display: flex;
+  justify-content: center;
+}
+
+.avatar img {
+  width: 164px;
+  height: 164px;
+  border-radius: 50%;
+  border: 3px solid black;
+}
+
+/* BOTONES */
+.btn {
+  width: 300px;
+  height: 58px;
+  margin: 15px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  font-size: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.claro {
+  background: linear-gradient(90deg, #AE5CDE, #645DA1);
+}
+
+.medio {
+  background: #6B4FB3;
+}
+
+.oscuro {
+  background: #4B2E83;
+}
+
+/* ===================== */
+/* PORTAFOLIO */
+/* ===================== */
+
+.portafolio-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -40px;
+}
+
+.titulo-box {
+  width: 155px;
+  height: 48px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.subtitulo-box {
+  width: 245px;
+  height: 28px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.galeria {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.img1 { width: 179px; height: 255px; object-fit: contain; }
+.img2 { width: 179px; height: 253px; object-fit: contain; }
+.img3 { width: 230px; height: 230px; object-fit: contain; }
+
+/* ===================== */
+/* EDITORIAL */
+/* ===================== */
+
+.editorial {
+  position: relative;
+  height: 800px;
+}
+
+.titulo-editorial {
+  position: absolute;
+  top: 150px;
+  left: 20px;
+}
+
+.eimg {
+  position: absolute;
+  width: 163px;
+  height: 163px;
+  object-fit: cover;
+}
+
+.img4 { left: 34px; top: 204px; }
+.img5 { left: 208px; top: 204px; }
+.img6 { left: 34px; top: 394px; }
+.img7 { left: 208px; top: 397px; }
+
+.texto-editorial {
+  position: absolute;
+  left: 27px;
+  top: 590px;
+  width: 340px;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* ===================== */
+/* PROYECTO */
+/* ===================== */
+
+.proyecto {
+  position: relative;
+  height: 800px;
+}
+
+.titulo-proyecto {
+  position: absolute;
+  left: 45px;
+  top: 164px;
+  width: 279px;
+  height: 47px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pimg {
+  position: absolute;
+  object-fit: cover;
+}
+
+.img8 { left: 106px; top: 230px; width: 157px; height: 220px; }
+.img9 { left: 70px; top: 469px; width: 109px; height: 109px; }
+.img10 { left: 215px; top: 469px; width: 109px; height: 109px; }
+
+.texto-proyecto {
+  position: absolute;
+  left: 14px;
+  top: 611px;
+  width: 365px;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* ===================== */
+/* CONTACTO */
+/* ===================== */
+
+.contacto {
+  position: relative;
+  height: 800px;
+}
+
+.titulo-contacto {
+  position: absolute;
+  left: 87px;
+  top: 153px;
+  width: 263px;
+  height: 55px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.desc-contacto {
+  position: absolute;
+  left: 33px;
+  top: 222px;
+  width: 320px;
+  font-size: 14px;
+}
+
+.exp-titulo {
+  position: absolute;
+  left: 38px;
+  top: 342px;
+  width: 106px;
+  height: 29px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.exp-texto {
+  position: absolute;
+  left: 33px;
+  top: 384px;
+  font-size: 14px;
+}
+
+.img11 {
+  position: absolute;
+  left: 28px;
+  top: 469px;
+  width: 333px;
+  height: 93px;
+  object-fit: cover;
+}
+
+.contacto-titulo {
+  position: absolute;
+  left: 25px;
+  top: 601px;
+  width: 85px;
+  height: 28px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* LINKS CONTACTO */
+.contact-links {
+  position: absolute;
+  top: 640px;
+  left: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-links a {
+  text-decoration: none;
+  color: black;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 220px;
+}
+
+.contact-links a i {
+  font-size: 20px;
+}
+
+/* ===================== */
+/* NAVBAR */
+/* ===================== */
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 393px;
+  height: 70px;
+  background: linear-gradient(90deg, #AE5CDE, #645DA1);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -5px 15px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.bottom-nav a {
+  color: white;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+/* ESPACIO PARA NAV */
+.espacio-nav {
+  height: 80px;
+}
